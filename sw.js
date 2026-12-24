@@ -1,5 +1,5 @@
 /* روزیار ۵.۲.۲ — آفلاین‌اول */
-const CACHE_NAME = 'ruzyar-v5.2.2';
+const CACHE_NAME = 'ruzyar-v5.5.0';
 const APP_ENTRY = './Ruzyar_V5_2_2.html';
 const CORE_FILES = [
   APP_ENTRY,
